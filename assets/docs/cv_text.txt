@@ -1,0 +1,61 @@
+
+
+Anderson Fabian Causa Mappe
+Cra. 21 #58-38 San Luis•Bogotá, 111311•fabian346@gmail.com•+57 350-480-7142
+Educación
+Universidad del TolimaIbagué, Tolima
+Título, Ingeniero de Sistemas31/marzo/2023
+seminario: en modelado BD Oracle y PL/SQL (procedimientos de almacenado)
+Universidad del TolimaIbagué, Tolima
+Título, Tecnólogo en Bases de Datos24/marzo/2023
+seminario: creacion de Apis con el framework de ASP.NET (C#) y Blazor
+Universidad de Ibagué, Programa AvancemosIbagué, Tolima
+Bachiller Académico12/julio/2011
+Experiencia
+SOFTTEK RENOVATION S.A.SRemoto
+Software Developer JBPMDiciembre 2024 - Junio 2025
+•creación de procesos de negocio con JBPM.
+•creación de SP Oracle(procedimienos de almecenado).
+•creación de base de datos oracle para proyecto JBPM.
+•creación y configuracion de pipelines para Bitbucket (Docker).
+Periferia IT GruopRemoto
+Desarrollador Back EndOctubre 2024 - Diciembre 2024
+•creación de micro servicios con java, Spring boot y javaScript.
+•creación de SP Oracle(procedimienos de almecenado).
+•creación y actualizacion de pruebas unitarias.
+•soporte a servicios rest.
+Ubits Learning SolutionsRemoto
+Junior Software EngineerFebrero 2022 - Enero 2024
+•creación de infraestructura a codigo en proyectos CDK y Serverless de AWS con Python y Node.Js
+•creación de Lambdas, colas SQS, Topicos, conexion a S3 (AWS), soporte a servicios web Rest.
+•creación de microservicios con Java y Sprint Boot, java y Apache Camel, python y Lambdas (AWS).
+•migración de un APi chatBot en python a proyecto serverless (AWS).
+•conexiones a base de datos relacionales RDS, MySql, oracle, PostgreSQL, auroraDB y no relacionales MongoDB
+y DynamoDB.
+•despliegues y gestion de contenedores AWS (EC2, ECS, EKS y ECR).
+•gestion de roles con AWS AIM.
+•monitoreo y observabilidad con AWS CloudWatch
+1
+
+SoaintRemoto
+Desarrollador de JavaOctubre 2019 - Diciembre 2021
+•creación de micro servicios con java ,Spring boot y javaScript.
+•soporte a servicios rest.
+•creación de SP Oracle(procedimientos de almecenado).
+•soporte y creacion de modulos en Angular, consumo de servicios rest en angular.
+•despliegue de servidores de aplicacion como widlFly y Openshift Container Platform.
+•desarollo y gestion de procesos con JBPM - Red Hat.
+Liderazgo & Actividades
+SOFTTEK RENOVATION S.A.SRemoto
+Software Developer JBPMDiciembre 2024 - Junio 2025
+•curso seguridad de la informacion.
+•curso ciberrseguridad.
+•curso ingles.
+Habilidades & Intereses
+Técnico:IDE’s intellij idea, sqlDeveloper, datagrip, visual studio, SQL Server Management Studio, Git, GitHub,
+GitLab, bitbucket, Docker, Jira, Mantis, slack, teams, trello.
+•lenguajes de programacion: Java, Python, C#, Node.Js, AWS (EC2, ECS, EKS, ECR, CloudWatch, RDS,
+Lambdas, AIM, CloudFormation, SQS, Topicos SNS, S3).
+Idioma:Ingles A2
+Intereses:Ciclismo, Trekking, Camping, Escalada Deportiva, Ultimate.
+2
